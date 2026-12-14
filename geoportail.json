@@ -3,5 +3,10 @@
   "auteur": "Rémy Rochford",
   "couleur_limite": "#d81b60",
   "couleur_points": "#1565c0",
-  "couches_wmts": []
+    "couches_wmts": [
+    {
+      "nom": "Orthophoto SWISSIMAGE",
+      "url": "https://wmts.geo.admin.ch/1.0.0/ch.swisstopo.swissimage/default/current/3857/{z}/{x}/{y}.jpeg"
+    }
+  ]
 }
